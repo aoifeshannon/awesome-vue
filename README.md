@@ -1169,6 +1169,7 @@ _Display non-editable events in a Calendar_
 
 #### Miscellaneous
 
+- [mailpeek](https://github.com/mailpeek/mailpeek) - Email preview component that simulates Gmail and Outlook rendering with device-responsive views.
 - [vue-kanban](https://github.com/BrockReece/vue-kanban) - A flexible drag and drop kanban board component
 - [v-offline](https://github.com/vinayakkulkarni/v-offline) - Simple, tiny and easy to use detection of offline & online events for your Vue app (less than 390b minified)
 - [vue-connection-listener](https://github.com/Botre/vue-connection-listener) - Vue event bus plugin listening for online/offline changes.
